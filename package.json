@@ -1,0 +1,38 @@
+{
+  "name": "enrichanything-public-api",
+  "version": "0.1.0",
+  "description": "Thin client for EnrichAnything's public market and report API.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.enrichanything.com/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhumanai/enrichanything-public-api-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bhumanai/enrichanything-public-api-node/issues"
+  },
+  "keywords": [
+    "enrichment",
+    "prospecting",
+    "market-research",
+    "sales",
+    "api",
+    "public-api"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
